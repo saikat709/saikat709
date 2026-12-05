@@ -47,35 +47,89 @@ class Saikat:
 
 **Languages**
 
-<img src="https://skillicons.dev/icons?i=c,cpp,python,js,java" alt="C, C++, Python, JavaScript, Java" />
+<img src="https://skillicons.dev/icons?i=c,cpp,python,js,ts,java,rust" alt="Languages" />
 
 **Frontend**
 
-<img src="https://skillicons.dev/icons?i=react,nextjs,html,css,materialui" alt="React, Next.js, HTML, CSS, MUI" />
+<img src="https://skillicons.dev/icons?i=react,nextjs,angular,html,css,tailwind,materialui,htmx" alt="Frontend" />
 
-**Backend & Tools**
+**Backend & Desktop**
 
-<img src="https://skillicons.dev/icons?i=django,nodejs,git,github,vscode" alt="Django, Node.js, Git, GitHub, VS Code" />
+<img src="https://skillicons.dev/icons?i=django,fastapi,nodejs,express,electron" alt="Backend and desktop" />
 
-![PythonAnywhere](https://img.shields.io/badge/PythonAnywhere-1D9FD7?style=for-the-badge&logo=pythonanywhere&logoColor=white)
+**Databases**
+
+<img src="https://skillicons.dev/icons?i=postgres,mongodb,prisma" alt="Databases" />
+
+**DevOps & Tools**
+
+<img src="https://skillicons.dev/icons?i=docker,nginx,linux,ubuntu,githubactions,cloudflare,git,github,vscode" alt="DevOps and tools" />
+
+![Django REST Framework](https://img.shields.io/badge/Django%20REST%20Framework-1f2937?style=for-the-badge) ![Django Channels](https://img.shields.io/badge/Django%20Channels-1f2937?style=for-the-badge) ![Axum](https://img.shields.io/badge/Axum-1f2937?style=for-the-badge) ![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-1f2937?style=for-the-badge) ![pgvector](https://img.shields.io/badge/pgvector-1f2937?style=for-the-badge) ![LangChain](https://img.shields.io/badge/LangChain-1f2937?style=for-the-badge) ![Ollama](https://img.shields.io/badge/Ollama-1f2937?style=for-the-badge) ![PythonAnywhere](https://img.shields.io/badge/PythonAnywhere-1f2937?style=for-the-badge)
 
 </div>
 
-## <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f31f/512.gif" width="30" alt="star" /> Current Projects
+## <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f31f/512.gif" width="30" alt="star" /> Projects
 
 <table>
 <tr>
 <td width="50%" valign="top">
-
-### 💬 Real-Time Chat App
-Full-featured chat with **messaging**, **video calls** and **audio calls** using Django Channels + React. Think WhatsApp, built from scratch.
-
+<h3>🔥 Flamebase</h3>
+<p>Open-source Firebase alternative in <b>Rust + Axum</b> with Auth, Database, Functions and Storage, compatible with the Firebase SDK. Built with Md. Afif Hasan. <a href="https://github.com/flamebase-org/flamebase">Repo →</a></p>
 </td>
 <td width="50%" valign="top">
-
-### 🧠 LangChain + JavaScript
-Building AI-powered web apps by integrating **LLMs** into real-world full-stack projects.
-
+<h3>🏆 OlympiadsRepo</h3>
+<p>Multi-tenant olympiad hosting and LMS platform with courses, quizzes and articles. <a href="https://olympiadsrepo.com">Visit →</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h3>🛒 SellerVai</h3>
+<p>Multi-tenant social commerce SaaS for Bangladeshi sellers. <b>FastAPI, Next.js, pgvector</b>.</p>
+</td>
+<td width="50%" valign="top">
+<h3>⭐ ReviewDekhi</h3>
+<p>Community review platform for Bangladeshi informal commerce.</p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h3>🩺 Doctor Vai</h3>
+<p>Offline-first AI clinical decision support for field health workers. <b>Electron, PGlite, Ollama</b>.</p>
+</td>
+<td width="50%" valign="top">
+<h3>🐔 ChickCheck</h3>
+<p>Farm video monitoring that tracks animals, flags abnormalities and alerts owners. <i>In progress</i>.</p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h3>🎬 Kanobi</h3>
+<p>Prototype content engine turning stand-up specials into short videos. <b>Angular, LLMs</b>.</p>
+</td>
+<td width="50%" valign="top">
+<h3>💊 MediPlus MSL</h3>
+<p>Desktop application built with <b>Electron, Express and MongoDB</b>.</p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h3>📜 Certificate Validation</h3>
+<p>IMD certificate generation and validation system. <b>Next.js, Prisma, PostgreSQL</b>.</p>
+</td>
+<td width="50%" valign="top">
+<h3>🧩 Better Codeforces</h3>
+<p>Browser extension work for competitive programmers.</p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h3>💬 Real-Time Chat App</h3>
+<p>Messaging, audio and video calls using <b>Django Channels + React</b>.</p>
+</td>
+<td width="50%" valign="top">
+<h3>🧠 LangChain + JavaScript</h3>
+<p>Exploring LLM integration in real-world full-stack web apps.</p>
 </td>
 </tr>
 </table>
@@ -100,7 +154,7 @@ Building AI-powered web apps by integrating **LLMs** into real-world full-stack 
 ![GitHub Streak](https://github-readme-stats-fast.vercel.app/api/streak?username=saikat709&theme=radical)
 ![Top Languages](https://github-readme-stats-fast.vercel.app/api/top-langs/?username=saikat709&layout=compact&theme=radical)
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=saikat709&theme=radical&area=true&hide_border=true" width="100%" alt="Contribution graph" />
+<img src="https://ghchart.rshah.org/36BCF7/saikat709" width="100%" alt="Contribution chart" />
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/saikat709/saikat709/output/snake-dark.svg" />
