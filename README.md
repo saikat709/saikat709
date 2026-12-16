@@ -98,7 +98,7 @@ class Saikat:
 <p>Offline-first AI clinical decision support for field health workers. <b>Electron, PGlite, Ollama</b>.</p>
 </td>
 <td width="50%" valign="top">
-<h3>🐔 ChickCheck</h3>
+<h3>🐔 Khamar Prohori</h3>
 <p>Farm video monitoring that tracks animals, flags abnormalities and alerts owners. <i>In progress</i>.</p>
 </td>
 </tr>
